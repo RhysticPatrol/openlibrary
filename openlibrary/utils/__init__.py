@@ -6,7 +6,7 @@ from enum import Enum
 from subprocess import CalledProcessError, run
 from typing import Literal
 
-_SUBJECT_CHARS_TO_DROP = frozenset(""";/?:@&=+$,<>#%"{}|\\^[]`\n\r""")
+_SUBJECT_CHARS_TO_DROP = frozenset(""";/?:@&=$,<>%"{}|\\^[]`\n\r""")
 
 
 def normalize_subject_name(name: str) -> str:
